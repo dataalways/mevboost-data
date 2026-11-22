@@ -1,3 +1,12 @@
+### As of November 2026 this dataset will no longer be publicly updated.
+
+Please get in touch if you want recent data (it's still free + CC0 license):
+
+- Email: data.always@protonmail.com
+- Twitter: [@dataalways](https://x.com/dataalways)
+
+----
+
 # MEV-Boost Winning Bid Data
 
 This repository is a collection of [public domain](https://creativecommons.org/public-domain/cc0/) Ethereum [MEV-Boost](https://boost.flashbots.net/) winning bid data.
